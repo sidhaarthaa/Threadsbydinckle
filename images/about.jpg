@@ -1,0 +1,11 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0.5" y2="1"><stop offset="0" stop-color="#FAF8F5"/><stop offset="1" stop-color="#F0E8DA"/></linearGradient>
+<radialGradient id="g"><stop offset="0" stop-color="#C9A87C" stop-opacity="0.15"/><stop offset="1" stop-color="transparent"/></radialGradient>
+</defs>
+<rect width="800" height="1000" fill="url(#bg)"/>
+<ellipse cx="400" cy="450" rx="250" ry="250" fill="url(#g)"/>
+<circle cx="400" cy="400" r="100" fill="none" stroke="#C9A87C" stroke-width="0.5" opacity="0.2"/>
+<circle cx="400" cy="400" r="150" fill="none" stroke="#C9A87C" stroke-width="0.3" opacity="0.1"/>
+<text x="400" y="700" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#787676" opacity="0.12" letter-spacing="8">OUR STORY</text>
+</svg>

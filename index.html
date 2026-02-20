@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Threads by Dinckle — Luxury silk and satin scrunchies handcrafted for everyday elegance. Shop our curated collections of premium hair accessories.">
+  <title>Threads by Dinckle — Luxury Hair Accessories</title>
+  <link rel="stylesheet" href="index.css">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧵</text></svg>">
+</head>
+
+<body>
+
+
+
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <img src="images/hero-banner.png" alt="Luxury silk hair accessories editorial" id="heroImage">
+    </div>
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <p class="hero__tagline">Luxury Hair Accessories</p>
+      <h1 class="hero__title">Elevate Your <em>Everyday</em></h1>
+      <p class="hero__subtitle">Handcrafted silk and satin scrunchies designed to be as gentle on your hair as they are
+        beautiful on you.</p>
+      <a href="#products" class="hero__cta">
+        Shop the Collection
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 12h14" />
+          <path d="m12 5 7 7-7 7" />
+        </svg>
+      </a>
+    </div>
+
+  </section>
+
+  <!-- ===== Marquee ===== -->
+  <div class="marquee">
+    <div class="marquee__track">
+      <div class="marquee__item">100% Mulberry Silk <span class="dot"></span> Satin Dreams <span class="dot"></span>
+        Handcrafted <span class="dot"></span> Gentle on Hair <span class="dot"></span> Sustainable <span
+          class="dot"></span> Made with Love <span class="dot"></span></div>
+      <div class="marquee__item">100% Mulberry Silk <span class="dot"></span> Satin Dreams <span class="dot"></span>
+        Handcrafted <span class="dot"></span> Gentle on Hair <span class="dot"></span> Sustainable <span
+          class="dot"></span> Made with Love <span class="dot"></span></div>
+    </div>
+  </div>
+
+  <!-- ===== Collections ===== -->
+  <section class="collections" id="collections">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-header__label">Curated For You</p>
+        <h2 class="section-header__title">Shop by <em>Collection</em></h2>
+        <p class="section-header__description">Discover our thoughtfully curated collections, from timeless silk
+          classics to limited-edition seasonal designs.</p>
+      </div>
+      <div class="collections__grid">
+        <div class="collection-card reveal reveal-delay-1">
+          <div class="collection-card__image">
+            <img src="images/collection-gen.png" alt="Silk Classics Collection">
+          </div>
+          <div class="collection-card__overlay"></div>
+          <div class="collection-card__content">
+            <h3 class="collection-card__name">Silk Classics</h3>
+            <p class="collection-card__count">12 products</p>
+            <a href="#products" class="collection-card__link">
+              Explore
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="collection-card reveal reveal-delay-2">
+          <div class="collection-card__image collection-card__image--satin">
+            <div class="collection-gradient" aria-label="Satin Dreams Collection"></div>
+          </div>
+          <div class="collection-card__overlay"></div>
+          <div class="collection-card__content">
+            <h3 class="collection-card__name">Satin Dreams</h3>
+            <p class="collection-card__count">8 products</p>
+            <a href="#products" class="collection-card__link">
+              Explore
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="collection-card reveal reveal-delay-3">
+          <div class="collection-card__image collection-card__image--limited">
+            <div class="collection-gradient" aria-label="Limited Edition Collection"></div>
+          </div>
+          <div class="collection-card__overlay"></div>
+          <div class="collection-card__content">
+            <h3 class="collection-card__name">Limited Edition</h3>
+            <p class="collection-card__count">5 products</p>
+            <a href="#products" class="collection-card__link">
+              Explore
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Products ===== -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-header__label">Our Bestsellers</p>
+        <h2 class="section-header__title">The <em>Collection</em></h2>
+        <p class="section-header__description">Each scrunchie is handcrafted with premium fabrics — gentle on your hair
+          and stunning on your wrist.</p>
+      </div>
+
+      <div class="products__filters reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="silk">Silk</button>
+        <button class="filter-btn" data-filter="satin">Satin</button>
+        <button class="filter-btn" data-filter="velvet">Velvet</button>
+        <button class="filter-btn" data-filter="limited">Limited Edition</button>
+      </div>
+
+      <div class="products__grid" id="productsGrid">
+        <!-- Product 1 -->
+        <div class="product-card reveal" data-category="silk" data-id="1" data-name="Blush Silk Scrunchie"
+          data-price="24.00" data-original="32.00" data-image="images/product-1-gen.png">
+          <div class="product-card__image-wrapper">
+            <img src="images/product-1-gen.png" alt="Blush Silk Scrunchie">
+            <span class="product-card__badge">Sale</span>
+            <div class="product-card__actions">
+              <button class="product-card__action-btn" aria-label="Wishlist">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                </svg>
+              </button>
+              <button class="product-card__action-btn quick-view-trigger" aria-label="Quick view">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+              </button>
+            </div>
+            <button class="product-card__quick-add" data-add-to-cart>Add to Cart</button>
+          </div>
+          <div class="product-card__info">
+            <h3 class="product-card__name">Blush Silk Scrunchie</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">$24.00</span>
+              <span class="product-card__price-original">$32.00</span>
+            </div>
+            <div class="product-card__colors">
+              <span class="product-card__color-swatch active" style="background:#E8C4B8" title="Blush"></span>
+              <span class="product-card__color-swatch" style="background:#292526" title="Charcoal"></span>
+              <span class="product-card__color-swatch" style="background:#C9A87C" title="Champagne"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card reveal reveal-delay-1" data-category="silk" data-id="2"
+          data-name="Midnight Silk Scrunchie" data-price="28.00" data-image="images/product-2-gen.png">
+          <div class="product-card__image-wrapper">
+            <img src="images/product-2-gen.png" alt="Midnight Silk Scrunchie">
+            <div class="product-card__actions">
+              <button class="product-card__action-btn" aria-label="Wishlist">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                </svg>
+              </button>
+              <button class="product-card__action-btn quick-view-trigger" aria-label="Quick view">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+              </button>
+            </div>
+            <button class="product-card__quick-add" data-add-to-cart>Add to Cart</button>
+          </div>
+          <div class="product-card__info">
+            <h3 class="product-card__name">Midnight Silk Scrunchie</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">$28.00</span>
+            </div>
+            <div class="product-card__colors">
+              <span class="product-card__color-swatch active" style="background:#121111" title="Midnight"></span>
+              <span class="product-card__color-swatch" style="background:#4A3728" title="Espresso"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card reveal reveal-delay-2" data-category="satin" data-id="3"
+          data-name="Champagne Satin Scrunchie" data-price="22.00" data-image="images/product-3-gen.png">
+          <div class="product-card__image-wrapper">
+            <img src="images/product-3-gen.png" alt="Champagne Satin Scrunchie">
+            <span class="product-card__badge">Bestseller</span>
+            <div class="product-card__actions">
+              <button class="product-card__action-btn" aria-label="Wishlist">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                </svg>
+              </button>
+              <button class="product-card__action-btn quick-view-trigger" aria-label="Quick view">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+              </button>
+            </div>
+            <button class="product-card__quick-add" data-add-to-cart>Add to Cart</button>
+          </div>
+          <div class="product-card__info">
+            <h3 class="product-card__name">Champagne Satin Scrunchie</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">$22.00</span>
+            </div>
+            <div class="product-card__colors">
+              <span class="product-card__color-swatch active" style="background:#C9A87C" title="Champagne"></span>
+              <span class="product-card__color-swatch" style="background:#E8C4B8" title="Rose"></span>
+              <span class="product-card__color-swatch" style="background:#F2F2F2" title="Pearl"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card reveal reveal-delay-3" data-category="velvet" data-id="4"
+          data-name="Dusty Rose Velvet Scrunchie" data-price="26.00" data-image="images/product-4-gen.png">
+          <div class="product-card__image-wrapper">
+            <img src="images/product-4-gen.png" alt="Dusty Rose Velvet Scrunchie">
+            <div class="product-card__actions">
+              <button class="product-card__action-btn" aria-label="Wishlist">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                </svg>
+              </button>
+              <button class="product-card__action-btn quick-view-trigger" aria-label="Quick view">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+              </button>
+            </div>
+            <button class="product-card__quick-add" data-add-to-cart>Add to Cart</button>
+          </div>
+          <div class="product-card__info">
+            <h3 class="product-card__name">Dusty Rose Velvet Scrunchie</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">$26.00</span>
+            </div>
+            <div class="product-card__colors">
+              <span class="product-card__color-swatch active" style="background:#C48B9F" title="Dusty Rose"></span>
+              <span class="product-card__color-swatch" style="background:#7B506F" title="Mauve"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card reveal" data-category="silk" data-id="5" data-name="Pearl White Silk Scrunchie"
+          data-price="24.00" data-image="images/product-5-gen.png">
+          <div class="product-card__image-wrapper">
+            <img src="images/product-5-gen.png" alt="Pearl White Silk Scrunchie">
+            <div class="product-card__actions">
+              <button class="product-card__action-btn" aria-label="Wishlist">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                </svg>
+              </button>
+              <button class="product-card__action-btn quick-view-trigger" aria-label="Quick view">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+              </button>
+            </div>
+            <button class="product-card__quick-add" data-add-to-cart>Add to Cart</button>
+          </div>
+          <div class="product-card__info">
+            <h3 class="product-card__name">Pearl White Silk Scrunchie</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">$24.00</span>
+            </div>
+            <div class="product-card__colors">
+              <span class="product-card__color-swatch active" style="background:#F2F0ED" title="Pearl"></span>
+              <span class="product-card__color-swatch" style="background:#E8C4B8" title="Blush"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-card reveal reveal-delay-1" data-category="satin" data-id="6"
+          data-name="Espresso Satin Scrunchie" data-price="22.00" data-original="28.00"
+          data-image="images/product-6-gen.png">
+          <div class="product-card__image-wrapper">
+            <img src="images/product-6-gen.png" alt="Espresso Satin Scrunchie">
+            <span class="product-card__badge">Sale</span>
+            <div class="product-card__actions">
+              <button class="product-card__action-btn" aria-label="Wishlist">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                </svg>
+              </button>
+              <button class="product-card__action-btn quick-view-trigger" aria-label="Quick view">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+              </button>
+            </div>
+            <button class="product-card__quick-add" data-add-to-cart>Add to Cart</button>
+          </div>
+          <div class="product-card__info">
+            <h3 class="product-card__name">Espresso Satin Scrunchie</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">$22.00</span>
+              <span class="product-card__price-original">$28.00</span>
+            </div>
+            <div class="product-card__colors">
+              <span class="product-card__color-swatch active" style="background:#4A3728" title="Espresso"></span>
+              <span class="product-card__color-swatch" style="background:#292526" title="Charcoal"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="product-card reveal reveal-delay-2" data-category="limited" data-id="7"
+          data-name="Lavender Bloom Scrunchie" data-price="32.00" data-image="images/product-7-gen.png">
+          <div class="product-card__image-wrapper">
+            <img src="images/product-7-gen.png" alt="Lavender Bloom Scrunchie">
+            <span class="product-card__badge">Limited</span>
+            <div class="product-card__actions">
+              <button class="product-card__action-btn" aria-label="Wishlist">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                </svg>
+              </button>
+              <button class="product-card__action-btn quick-view-trigger" aria-label="Quick view">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+              </button>
+            </div>
+            <button class="product-card__quick-add" data-add-to-cart>Add to Cart</button>
+          </div>
+          <div class="product-card__info">
+            <h3 class="product-card__name">Lavender Bloom Scrunchie</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">$32.00</span>
+            </div>
+            <div class="product-card__colors">
+              <span class="product-card__color-swatch active" style="background:#B8A9C9" title="Lavender"></span>
+              <span class="product-card__color-swatch" style="background:#E8CDE8" title="Lilac"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 8 -->
+        <div class="product-card reveal reveal-delay-3" data-category="limited" data-id="8"
+          data-name="Sage Green Silk Scrunchie" data-price="30.00" data-image="images/product-8-gen.png">
+          <div class="product-card__image-wrapper">
+            <img src="images/product-8-gen.png" alt="Sage Green Silk Scrunchie">
+            <span class="product-card__badge">New</span>
+            <div class="product-card__actions">
+              <button class="product-card__action-btn" aria-label="Wishlist">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                </svg>
+              </button>
+              <button class="product-card__action-btn quick-view-trigger" aria-label="Quick view">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+              </button>
+            </div>
+            <button class="product-card__quick-add" data-add-to-cart>Add to Cart</button>
+          </div>
+          <div class="product-card__info">
+            <h3 class="product-card__name">Sage Green Silk Scrunchie</h3>
+            <div class="product-card__price">
+              <span class="product-card__price-current">$30.00</span>
+            </div>
+            <div class="product-card__colors">
+              <span class="product-card__color-swatch active" style="background:#A8B5A0" title="Sage"></span>
+              <span class="product-card__color-swatch" style="background:#C8D5C0" title="Mint"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Lookbook ===== -->
+  <section class="lookbook" id="lookbook">
+    <div class="container">
+      <div class="lookbook__grid">
+        <div class="lookbook__image reveal">
+          <img src="images/lookbook-1-gen.png" alt="Model wearing silk scrunchie editorial style">
+        </div>
+        <div class="lookbook__content reveal reveal-delay-2">
+          <p class="lookbook__label">Spring / Summer 2026</p>
+          <h2 class="lookbook__title">The Art of <em>Effortless</em> Beauty</h2>
+          <p class="lookbook__text">Our scrunchies are more than accessories — they're a gentle luxury for your hair.
+            Crafted from 100% mulberry silk and premium satin, every piece is designed to reduce friction, prevent
+            breakage, and keep your style looking polished from morning to night.</p>
+          <a href="#products" class="lookbook__cta">
+            View the Lookbook
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="lookbook__grid" style="margin-top: var(--space-4xl);">
+        <div class="lookbook__content reveal">
+          <p class="lookbook__label">Sustainable Luxe</p>
+          <h2 class="lookbook__title">Made with <em>Purpose</em></h2>
+          <p class="lookbook__text">Every Threads by Dinckle scrunchie is handcrafted using sustainable,
+            ethically-sourced fabrics. We
+            believe luxury should never come at the cost of our planet. From our zero-waste production process to our
+            recyclable packaging, we're committed to beauty that feels good — inside and out.</p>
+          <a href="#about" class="lookbook__cta">
+            Our Story
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+        <div class="lookbook__image reveal reveal-delay-2">
+          <img src="images/lookbook-2-gen.png" alt="Sustainable craftsmanship lifestyle shot">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Testimonials ===== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-header__label">Customer Love</p>
+        <h2 class="section-header__title">What They're <em>Saying</em></h2>
+        <p class="section-header__description">Join thousands of women who've made the switch to silk.</p>
+      </div>
+      <div class="testimonials__grid">
+        <div class="testimonial-card reveal reveal-delay-1">
+          <div class="testimonial-card__stars">
+            <svg viewBox="0 0 24 24">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+          </div>
+          <p class="testimonial-card__text">"I've tried so many silk scrunchies, but Threads by Dinckle's quality is
+            unmatched. My
+            hair has zero creases and the colors are even more beautiful in person."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">S</div>
+            <div>
+              <p class="testimonial-card__name">Sarah M.</p>
+              <p class="testimonial-card__verified">✓ Verified Purchase</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal reveal-delay-2">
+          <div class="testimonial-card__stars">
+            <svg viewBox="0 0 24 24">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+          </div>
+          <p class="testimonial-card__text">"The champagne scrunchie is my absolute favorite — I wear it every day. It
+            holds my thick hair perfectly without pulling or snagging. Obsessed!"</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">A</div>
+            <div>
+              <p class="testimonial-card__name">Aisha K.</p>
+              <p class="testimonial-card__verified">✓ Verified Purchase</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal reveal-delay-3">
+          <div class="testimonial-card__stars">
+            <svg viewBox="0 0 24 24">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+          </div>
+          <p class="testimonial-card__text">"Bought these as bridesmaid gifts and everyone was thrilled! The packaging
+            is gorgeous and the quality feels incredibly luxurious. Will buy again."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">E</div>
+            <div>
+              <p class="testimonial-card__name">Emma R.</p>
+              <p class="testimonial-card__verified">✓ Verified Purchase</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__image reveal">
+          <img src="images/about-gen.png" alt="Threads by Dinckle artisan crafting silk scrunchies">
+        </div>
+        <div class="about__content reveal reveal-delay-2">
+          <p class="about__label">Our Story</p>
+          <h2 class="about__title">Crafted with Care, Worn with <em>Confidence</em></h2>
+          <p class="about__text">Threads by Dinckle was born from a simple belief: your hair accessories should be as
+            gentle and
+            beautiful as you are. Founded in 2026 by two sisters with a passion for sustainable luxury, we set out to
+            create scrunchies that feel like a daily act of self-care.</p>
+          <p class="about__text">Every piece is handcrafted in small batches using 100% mulberry silk and premium satin,
+            sourced from ethical suppliers. We take pride in our zero-waste production process, ensuring that luxury
+            never costs the earth.</p>
+          <div class="about__stats">
+            <div>
+              <p class="about__stat-number">50K+</p>
+              <p class="about__stat-label">Happy Customers</p>
+            </div>
+            <div>
+              <p class="about__stat-number">100%</p>
+              <p class="about__stat-label">Mulberry Silk</p>
+            </div>
+            <div>
+              <p class="about__stat-number">Zero</p>
+              <p class="about__stat-label">Waste Process</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Newsletter ===== -->
+  <section class="newsletter" id="newsletter">
+    <div class="container container--narrow">
+      <div class="newsletter__inner reveal">
+        <h2 class="newsletter__title">Join the <em>Dinckle</em> Family</h2>
+        <p class="newsletter__text">Be the first to hear about new collections, exclusive offers, and styling tips.</p>
+        <form class="newsletter__form" id="newsletterForm">
+          <input type="email" class="newsletter__input" placeholder="Your email address" required>
+          <button type="submit" class="newsletter__submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Instagram ===== -->
+  <section class="instagram" id="instagram">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-header__label">@threadsbydinkle</p>
+        <h2 class="section-header__title">Follow Our <em>Journey</em></h2>
+      </div>
+    </div>
+    <div class="instagram__grid">
+      <div class="instagram__item instagram__item--1">
+        <div class="insta-gradient"></div>
+      </div>
+      <div class="instagram__item instagram__item--2">
+        <div class="insta-gradient"></div>
+      </div>
+      <div class="instagram__item instagram__item--3">
+        <div class="insta-gradient"></div>
+      </div>
+      <div class="instagram__item instagram__item--4">
+        <div class="insta-gradient"></div>
+      </div>
+      <div class="instagram__item instagram__item--5">
+        <div class="insta-gradient"></div>
+      </div>
+      <div class="instagram__item instagram__item--6">
+        <div class="insta-gradient"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">Threads <span>by Dinckle</span></div>
+          <p class="footer__brand-text">Luxury silk and satin scrunchies, handcrafted for everyday elegance. Gentle on
+            your hair, kind to the planet.</p>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5Zm9.2 1.45a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2ZM12 7.2a4.8 4.8 0 1 1 0 9.6 4.8 4.8 0 0 1 0-9.6Zm0 1.8a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z" />
+              </svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="YouTube">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M23.5 7.15a3.1 3.1 0 0 0-2.18-2.2C19.45 4.5 12 4.5 12 4.5s-7.45 0-9.32.45A3.1 3.1 0 0 0 .5 7.15 32.5 32.5 0 0 0 0 12a32.5 32.5 0 0 0 .5 4.85 3.1 3.1 0 0 0 2.18 2.2c1.87.45 9.32.45 9.32.45s7.45 0 9.32-.45a3.1 3.1 0 0 0 2.18-2.2A32.5 32.5 0 0 0 24 12a32.5 32.5 0 0 0-.5-4.85ZM9.6 15.7V8.3L15.9 12l-6.3 3.7Z" />
+              </svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="X">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M18.901 2H21.99L14.86 10.15L23.25 22H16.68L11.54 14.82L5.26 22H2.17L9.79 13.31L1.75 2H8.49L13.12 8.59L18.901 2ZM17.82 20.03H19.53L7.56 3.87H5.72L17.82 20.03Z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__column-title">Shop</h4>
+          <div class="footer__column-links">
+            <a href="#products">All Scrunchies</a>
+            <a href="#collections">Silk Collection</a>
+            <a href="#collections">Satin Collection</a>
+            <a href="#collections">Limited Editions</a>
+            <a href="#">Gift Sets</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__column-title">Help</h4>
+          <div class="footer__column-links">
+            <a href="#">Shipping & Returns</a>
+            <a href="#">Size Guide</a>
+            <a href="#">Care Instructions</a>
+            <a href="#">FAQ</a>
+            <a href="#">Contact Us</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__column-title">Company</h4>
+          <div class="footer__column-links">
+            <a href="#about">Our Story</a>
+            <a href="#">Sustainability</a>
+            <a href="#">Press</a>
+            <a href="#">Wholesale</a>
+            <a href="#">Careers</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; 2026 Threads by Dinckle. All rights reserved.</p>
+        <div class="footer__payments">
+          <div class="footer__payment-icon">VISA</div>
+          <div class="footer__payment-icon">MC</div>
+          <div class="footer__payment-icon">AMEX</div>
+          <div class="footer__payment-icon">PAY</div>
+          <div class="footer__payment-icon">GPay</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== Cart Drawer ===== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-drawer__header">
+      <h2 class="cart-drawer__title">Your Cart</h2>
+      <button class="cart-drawer__close" id="cartClose" aria-label="Close cart">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 6 6 18" />
+          <path d="m6 6 12 12" />
+        </svg>
+      </button>
+    </div>
+    <div class="cart-drawer__items" id="cartItems">
+      <div class="cart-drawer__empty" id="cartEmpty">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+          <path d="M3 6h18" />
+          <path d="M16 10a4 4 0 0 1-8 0" />
+        </svg>
+        <p>Your cart is empty</p>
+        <a href="#products" class="lookbook__cta" id="continueShopping">Continue Shopping</a>
+      </div>
+    </div>
+    <div class="cart-drawer__footer" id="cartFooter" style="display:none;">
+      <div class="cart-drawer__subtotal">
+        <span>Subtotal</span>
+        <span class="cart-drawer__subtotal-value" id="cartSubtotal">$0.00</span>
+      </div>
+      <p class="cart-drawer__shipping-note">Shipping & taxes calculated at checkout</p>
+      <button class="cart-drawer__checkout">Checkout</button>
+    </div>
+  </aside>
+
+  <!-- ===== Quick View Modal ===== -->
+  <div class="modal-overlay" id="quickViewOverlay">
+    <div class="quick-view" id="quickViewModal">
+      <div class="quick-view__image">
+        <img src="" alt="" id="qvImage">
+      </div>
+      <div class="quick-view__content">
+        <button class="quick-view__close" id="qvClose" aria-label="Close">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+        <h2 class="quick-view__name" id="qvName"></h2>
+        <div class="quick-view__price" id="qvPrice"></div>
+        <div class="quick-view__rating">
+          <div class="quick-view__rating-stars">
+            <svg viewBox="0 0 24 24">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+          </div>
+          <span>5.0 (127 reviews)</span>
+        </div>
+        <p class="quick-view__description" id="qvDescription">Handcrafted from the finest mulberry silk, this scrunchie
+          is gentle on your hair and adds a touch of everyday luxury. Reduces friction, prevents breakage, and keeps
+          your hairstyle intact all day.</p>
+        <p class="quick-view__options-label">Color</p>
+        <div class="quick-view__colors" id="qvColors">
+          <span class="quick-view__color-opt active" style="background:#E8C4B8"></span>
+          <span class="quick-view__color-opt" style="background:#292526"></span>
+          <span class="quick-view__color-opt" style="background:#C9A87C"></span>
+        </div>
+        <button class="quick-view__add-to-cart" id="qvAddToCart">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+            <path d="M3 6h18" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          Add to Cart - <span id="qvCartPrice">$24.00</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Pill Navigation Bar ===== -->
+  <nav class="pill-nav" id="pillNav">
+    <div class="pill-nav__brand">
+      <a href="#hero" class="pill-nav__logo">TbD</a>
+    </div>
+    <div class="pill-nav__links">
+      <a href="#collections" class="pill-nav__link" data-pill-nav>Shop</a>
+      <a href="#products" class="pill-nav__link" data-pill-nav>Collections</a>
+      <a href="#lookbook" class="pill-nav__link" data-pill-nav>Lookbook</a>
+      <a href="#about" class="pill-nav__link" data-pill-nav>Our Story</a>
+    </div>
+    <div class="pill-nav__cta-wrap">
+      <button class="pill-nav__menu-btn" id="pillMenuBtn" type="button" aria-expanded="false" aria-controls="pillMobileNav">Menu</button>
+      <button class="pill-nav__cta" id="cartBtn" type="button" aria-label="Open cart">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+          <path d="M3 6h18" />
+          <path d="M16 10a4 4 0 0 1-8 0" />
+        </svg>
+        <span>Cart</span>
+        <span class="cart-badge" id="cartBadge">0</span>
+      </button>
+    </div>
+  </nav>
+  <div class="pill-mobile-nav" id="pillMobileNav">
+    <a href="#collections" class="pill-mobile-nav__link" data-pill-mobile-link>Shop</a>
+    <a href="#products" class="pill-mobile-nav__link" data-pill-mobile-link>Collections</a>
+    <a href="#lookbook" class="pill-mobile-nav__link" data-pill-mobile-link>Lookbook</a>
+    <a href="#about" class="pill-mobile-nav__link" data-pill-mobile-link>Our Story</a>
+    <a href="#newsletter" class="pill-mobile-nav__link pill-mobile-nav__link--full" data-pill-mobile-link>Newsletter</a>
+    <button class="pill-mobile-nav__link pill-mobile-nav__link--full pill-mobile-nav__link--cart" id="pillMobileCartBtn" type="button">Open Cart</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
+
