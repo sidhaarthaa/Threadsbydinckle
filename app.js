@@ -18,27 +18,44 @@
     // ========== CART ==========
     function initCart() {
         const cartBtn = $("#cartBtn");
-        const cartClose = $('#cartClose');
+        const cartCloseBtns = $$('#cartClose, #cartCloseMobile');
         const cartOverlay = $('#cartOverlay');
         const cartDrawer = $('#cartDrawer');
+        const brandLogo = $('.pill-nav__logo');
+        let lastScrollY = window.scrollY;
 
-        if (!cartBtn || !cartDrawer || !cartOverlay || !cartClose) return;
+        if (!cartBtn || !cartDrawer || !cartOverlay || !cartCloseBtns.length) return;
 
         function openCart() {
+            lastScrollY = window.scrollY;
             cartOverlay.classList.add('active');
             cartDrawer.classList.add('active');
             document.body.style.overflow = 'hidden';
         }
 
-        function closeCart() {
+        function closeCart(options = {}) {
+            const restoreScroll = options.restoreScroll === true;
             cartOverlay.classList.remove('active');
             cartDrawer.classList.remove('active');
             document.body.style.overflow = '';
+
+            if (restoreScroll) {
+                window.scrollTo({ top: lastScrollY, behavior: 'auto' });
+            }
         }
 
         cartBtn.addEventListener('click', openCart);
-        cartClose.addEventListener('click', closeCart);
+        cartCloseBtns.forEach(btn => btn.addEventListener('click', () => closeCart()));
         cartOverlay.addEventListener('click', closeCart);
+
+        if (brandLogo) {
+            brandLogo.addEventListener('click', (e) => {
+                if (!cartDrawer.classList.contains('active')) return;
+                e.preventDefault();
+                e.stopImmediatePropagation();
+                closeCart({ restoreScroll: true });
+            });
+        }
 
         document.addEventListener('click', (e) => {
             const continueBtn = e.target.closest('#continueShopping');
